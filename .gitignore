@@ -1,17 +1,12 @@
 # Python
-
 **pycache**/
 *.py[cod]
 *$py.class
-
 # Virtual Environment
-
 venv/
 env/
 .venv/
-
 # Jupyter
-
 .ipynb_checkpoints/
 
 # VS Code
